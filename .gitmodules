@@ -1,3 +1,7 @@
 [submodule "src/genesis_ros"]
 	path = src/genesis_ros
 	url = https://github.com/vybhav-ibr/genesis_ros
+[submodule "Ryzers"]
+	path = Ryzers
+	url = https://github.com/pGovm/Ryzers.git
+	branch = genesis-ros2
